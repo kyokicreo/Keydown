@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="tictac.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <main>
+        <section class="container h" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+            <h1 class="container welcome">Добро пожаловать дружище!!!</h1>
+        </section>
+        <section class="container btna" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+            <button class="tic1" onclick="joke()">Печатный тренажер</button>
+            <button class="tic2">Секретная игра</button>
+        </section>
+
+
+        <section class="container hero">
+            <div class="box-hero" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                <h2 class="h-hero">Привет друг!!!</h2>
+                <p class="p-hero">Я — Шкипер, и это крестики-нолики для двоих. Два игрока, одно поле, и каждая клетка —
+                    маленькая битва. Ставишь крестик, соперник ставит нолик, думаешь, победа близко… а он тебя
+                    блокирует. Забавно смотреть, как ваши планы рушатся, а я тихонько подшучиваю. Побеждает тот, кто
+                    внимательнее, а проигравший пусть попробует в следующий раз и не обижайся — я всё равно посмеюсь.
+
+            </div>
+            <img src="images/images (6).jpg" alt="" class="img-hero" data-aos="flip-left"
+                data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+        </section>
+        <section class="container factor" data-aos="flip-left" data-aos-easing="ease-out-cubic"
+            data-aos-duration="2000">
+            <h2 class="int" id="int">Интересный факт</h2>
+            <p id="fact" class="fact"></p>
+        </section>
+        <section class="container about" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+            <h2 class="h-about">Кстати, введи свое имя чтобы ты не был пустышкой в строчке</h2>
+            <input type="text" id="login" placeholder="Введи имя">
+            <p id="resultat"></p>
+            <button class="start" onclick="start()">Нажми если ввел</button>
+        </section>
+    </main>
+    <script src="tictac.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>

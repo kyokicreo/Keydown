@@ -1,0 +1,338 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.zero {
+    background: linear-gradient(
+        120deg,
+        #0b0b1d,
+        #60606b,
+        #2d2835
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 18s ease infinite;
+}
+
+.blue {
+    background: linear-gradient(
+        120deg,
+        #313131,
+        #000000,
+        #0202ff
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 18s ease infinite;
+}
+
+.orange {
+    background: linear-gradient(
+        120deg,
+        #e2de03,
+        #f37500,
+        #be0202
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 18s ease infinite;
+}
+
+.purple {
+    background: linear-gradient(
+        120deg,
+        #667eea,
+        #764ba2,
+        #f093fb
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 18s ease infinite;
+}
+
+.ocean {
+    background: linear-gradient(
+        120deg,
+        #2E3192,
+        #1BFFFF,
+        #00D4FF
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 18s ease infinite;
+}
+
+.sunset {
+    background: linear-gradient(
+        120deg,
+        #ff6b6b,
+        #ee5a6f,
+        #c44569,
+        #f8b500
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 18s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    width: 100%;
+}
+
+h1 {
+    color: white;
+    font-size: clamp(24px, 4vw, 36px);
+    font-weight: 700;
+    text-align: center;
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    min-height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#result {
+    color: white;
+    font-size: clamp(18px, 3vw, 24px);
+    font-weight: 500;
+    text-align: center;
+    min-height: 30px;
+}
+
+.cubes {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.tria {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    justify-content: center;
+}
+
+.cube {
+    width: 110px;
+    height: 110px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    border: 3px solid rgba(255, 255, 255, 0.4);
+    border-radius: 16px;
+    font-size: 72px;
+    font-weight: 800;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    user-select: none;
+}
+
+.cube:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.cube:active {
+    transform: scale(0.98);
+}
+
+#start {
+    max-width: 400px;
+    height: 50px;
+    padding: 0 20px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: 400;
+    color: white;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+#start:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+#start:active {
+    transform: translateY(0);
+}
+
+
+@media (max-width: 768px) {
+    .main {
+        gap: 30px;
+    }
+    
+    .cubes {
+        max-width: 400px;
+        padding: 25px;
+        gap: 12px;
+    }
+    
+    .tria {
+        gap: 12px;
+    }
+    
+    .cube {
+        width: 95px;
+        height: 95px;
+        font-size: 64px;
+        border-width: 2.5px;
+    }
+    
+    #start {
+        max-width: 280px;
+        padding: 14px 28px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    body {
+        padding: 15px;
+    }
+    
+    .main {
+        gap: 25px;
+    }
+    
+    .cubes {
+        max-width: 350px;
+        padding: 20px;
+        gap: 10px;
+    }
+    
+    .tria {
+        gap: 10px;
+    }
+    
+    .cube {
+        width: 85px;
+        height: 85px;
+        font-size: 56px;
+        border-width: 2px;
+        border-radius: 12px;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+    
+    #result {
+        font-size: 18px;
+    }
+    
+    #start {
+        max-width: 260px;
+        padding: 12px 24px;
+        font-size: 14px;
+    }
+}
+
+
+@media (max-width: 360px) {
+    .cubes {
+        max-width: 310px;
+        padding: 15px;
+        gap: 8px;
+    }
+    
+    .tria {
+        gap: 8px;
+    }
+    
+    .cube {
+        width: 75px;
+        height: 75px;
+        font-size: 48px;
+        border-width: 2px;
+    }
+    
+    h1 {
+        font-size: 20px;
+    }
+    
+    #start {
+        max-width: 240px;
+        padding: 10px 20px;
+    }
+}
+
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.5) rotate(-10deg);
+    }
+    50% {
+        transform: scale(1.1) rotate(5deg);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.cube {
+    animation: fadeIn 0.3s ease;
+}
+
+h1 {
+    animation: fadeIn 0.5s ease;
+}
+
+#result {
+    animation: fadeIn 0.4s ease;
+}

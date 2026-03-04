@@ -1,0 +1,419 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.zero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(
+        120deg,
+        #0b0b1d,
+        #60606b,
+        #2d2835
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 18s ease infinite;
+}
+
+.blue {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(
+        120deg,
+        #313131,
+        #000000,
+        #0202ff
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 18s ease infinite;
+}
+
+.orange {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(
+        120deg,
+        #e2de03,
+        #f37500,
+        #be0202
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 18s ease infinite;
+}
+
+.purple {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(
+        120deg,
+        #667eea,
+        #764ba2,
+        #f093fb
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 18s ease infinite;
+}
+
+.ocean {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(
+        120deg,
+        #2E3192,
+        #1BFFFF,
+        #00D4FF
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 18s ease infinite;
+}
+
+.sunset {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(
+        120deg,
+        #ff6b6b,
+        #ee5a6f,
+        #c44569,
+        #f8b500
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 18s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 900px;
+    padding: 20px;
+}
+
+.res {
+    padding: 30px 25px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 120px;
+}
+
+#result {
+    font-size: clamp(28px, 5vw, 64px);
+    font-weight: 600;
+    color: white;
+    margin: 0;
+    padding: 10px;
+    word-wrap: break-word;
+    text-align: center;
+}
+
+#next {
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 400;
+    font-size: clamp(20px, 3vw, 36px);
+    margin: 10px 0 0 0;
+    text-align: center;
+}
+
+#time {
+    font-size: clamp(24px, 4vw, 32px);
+    font-weight: 600;
+    color: white;
+    padding: 15px 30px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+#img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+#img:hover {
+    transform: scale(1.02);
+}
+
+#inpat {
+    color: white;
+    font-weight: 400;
+    font-size: clamp(18px, 3vw, 24px);
+    min-height: 34px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.boxkey {
+    width: 100%;
+    max-width: 700px;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.child {
+    display: flex;
+    gap: 5px;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.key {
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.key:active {
+    transform: scale(0.95);
+}
+
+.space {
+    width: 300px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#simba {
+    max-width: 400px;
+    height: 50px;
+    padding: 0 20px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: 400;
+    color: white;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+#simba:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.factor {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 25px 20px;
+    gap: 15px;
+    width: 100%;
+    max-width: 900px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.int {
+    color: white;
+    font-size: clamp(20px, 3vw, 28px);
+    font-weight: 600;
+}
+
+.fact {
+    color: white;
+    font-weight: 300;
+    font-size: clamp(16px, 2.5vw, 22px);
+    line-height: 1.6;
+}
+
+/* Mobile Optimization */
+@media (max-width: 768px) {
+    .zero, .blue, .orange, .purple, .ocean, .sunset {
+        padding: 15px;
+    }
+    
+    .box {
+        gap: 20px;
+        padding: 15px;
+    }
+    
+    .res {
+        padding: 25px 20px;
+        min-height: 100px;
+    }
+    
+    .boxkey {
+        padding: 20px 15px;
+        max-width: 100%;
+    }
+    
+    .child {
+        gap: 4px;
+    }
+    
+    .key {
+        width: 45px;
+        height: 45px;
+        font-size: 16px;
+    }
+    
+    .space {
+        width: 250px;
+        height: 45px;
+    }
+    
+    #time {
+        padding: 12px 25px;
+    }
+    
+    .factor {
+        padding: 20px 15px;
+    }
+    
+    #img {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    .box {
+        gap: 15px;
+        padding: 10px;
+    }
+    
+    .res {
+        padding: 20px 15px;
+        min-height: 80px;
+    }
+    
+    .child {
+        gap: 3px;
+    }
+    
+    .key {
+        width: 40px;
+        height: 40px;
+        font-size: 14px;
+    }
+    
+    .space {
+        width: 200px;
+        height: 40px;
+        font-size: 14px;
+    }
+    
+    .boxkey {
+        gap: 6px;
+        padding: 15px 10px;
+    }
+    
+    #simba {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 360px) {
+    .child {
+        gap: 2px;
+    }
+    
+    .key {
+        width: 35px;
+        height: 35px;
+        font-size: 12px;
+    }
+    
+    .space {
+        width: 180px;
+        height: 35px;
+        font-size: 13px;
+    }
+    
+    .boxkey {
+        padding: 12px 8px;
+    }
+}
+
+.foof {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}

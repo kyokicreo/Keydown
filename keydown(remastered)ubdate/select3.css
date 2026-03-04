@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto";
+    font-weight: 300;
+    color: whitesmoke;
+}
+
+
+
+
+.zero{
+height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+    120deg,
+    #0b0b1d,
+    #60606b,
+    #2d2835
+  );
+      background-size: 400% 400%;
+      animation: gradientMove 18s ease infinite;
+
+}
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+.blue{
+height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+    120deg,
+    #313131,
+    #000000,
+    #0202ff
+  );
+      background-size: 400% 400%;
+      animation: gradientMove 18s ease infinite;
+
+}
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+.orange{
+height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+    120deg,
+    #e2de03,
+    #f37500,
+    #be0202
+  );
+      background-size: 400% 400%;
+      animation: gradientMove 18s ease infinite;
+
+}
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.option{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+gap: 30px;
+width: 500px;
+height: 500px;
+border-radius: 32px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+
+.start {
+    width: 100%;
+    max-width: 250px;
+    padding: 0 20px;
+    height: 50px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: 400;
+    color: white;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+
+
+.start:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.start:active {
+    transform: translateY(-1px);
+}
+
+.box{
+    display: flex;
+    gap: 5px;
+}
+
+h1{
+    font-weight: 500;
+}
+#result{
+        color: #ff6b6b;
+    font-size: clamp(14px, 2vw, 16px);
+    font-weight: 500;
+    min-height: 20px;
+    text-align: center;
+}
+.select, .select1 {
+    flex: 0 0 auto;
+    min-width: 70px;
+    padding: 6px 10px;
+    border-radius: 12px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    font-size: clamp(14px, 2vw, 16px);
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.select {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.select:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.select:active {
+    transform: translateY(0);
+}

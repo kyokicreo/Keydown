@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Настройки тренажера</title>
+    <link rel="stylesheet" href="select.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="zero">
+    <main>
+        <section class="option" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+            <h1 id="big">Настройки тренажера</h1>
+
+            <h2>Сложность</h2>
+            <div class="box">
+                <button class="select" id="easyMode" onclick="easyMode()">Легко</button>
+                <button class="select" id="midMode" onclick="midMode()">Средне</button>
+                <button class="select" id="hardMode" onclick="hardMode()">Сложно</button>
+            </div>
+            
+            <h2 id="h">Время</h2>
+            <div class="box">
+                <button class="select" id="easy" onclick="tri()">30</button>
+                <button class="select" id="normal" onclick="six()">60</button>
+                <button class="select" id="hard" onclick="twelw()">120</button>
+            </div>
+            
+            <h2>Цвет заднего фона</h2>
+            <div class="box">
+                <button class="select1" id="zero" onclick="zero()">Zero</button>
+                <button class="select" id="space" onclick="space()">Space Blue</button>
+                <button class="select" id="orange" onclick="orange()">Orange Juice</button>
+            </div>
+            <div class="box">
+                <button class="select" id="purple" onclick="purple()">Purple Dream</button>
+                <button class="select" id="ocean" onclick="ocean()">Ocean Wave</button>
+                <button class="select" id="sunset" onclick="sunset()">Sunset Glow</button>
+            </div>
+            
+            <button class="start" onclick="start()">Начать</button>
+            <p id="result"></p>
+
+        </section>
+    </main>
+    <script src="select.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>

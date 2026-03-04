@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b0b1d">
+    <meta name="description" content="Печатная машинка">
+    <title>Добро пожаловать</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <main>
+        <section class="container h" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+            <h1 class="welcome">Добро пожаловать дружище!!!</h1>
+        </section>
+
+    
+    
+        <section class="container hero">
+            <div class="box-hero" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                <h2 class="h-hero">Как же ты сюда попал!</h2>
+                <p class="p-hero">Попал ты сюда по чистейшей случайности. Моя имя Алекс, на вашем языке Александр. Итак, при риске эпилепсии немедленно отключи экран
+                    и иди к врачу.
+                    Авторские права мне не нужны. Короче, тут есть и печатный тренажер и крестики нолики выйграй одну из этих игр на сложной сложности и получишь доступ к секретному призу. Ну давай иди играй, тебя ждут приключения!!! . Удачи
+                </p>
+            </div>
+            <img src="images/png-clipart-lion-alex-madagascar-character-animation-madagascar-penguins-mammal-heroes-thumbnail.png"
+                alt="Алекс из Мадагаскара" class="img-hero" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+        </section>
+        
+        <section class="container factor" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+            <h2 class="int" id="int">Интересный факт</h2>
+            <p id="fact" class="fact"></p>
+        </section>
+        
+        <section class="container about" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+            <h2 class="h-about">Кстати, введи свое имя чтобы ты не был пустышкой в строчке</h2>
+            <input type="text" id="login" placeholder="Введи имя">
+            <p id="resultat"></p>
+            <button class="start" onclick="start()">Нажми если ввел</button>
+        </section>
+    </main>
+    
+    <script src="index.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>

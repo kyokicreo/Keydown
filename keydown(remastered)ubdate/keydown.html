@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="keydown.css">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="zero">
+    <div id="box" class="box" >
+        <div class="res" data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1500">
+            <div id="result"></div>
+            <p id="next"></p>
+        </div>
+        <p id="time" data-aos="flip-left" data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine"></p>
+        <img src="" alt="" id="img" data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine"">
+     <div id="inpat" data-aos="fade-left"
+     data-aos-anchor="#example-anchor"
+     data-aos-offset="500"
+     data-aos-duration="500"></div>
+        <div class="boxkey" id="boxkey" data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine">
+            <div class="child">
+                <button class="key" id="key1">Й</button>
+                <button class="key" id="key2">Ц</button>
+                <button class="key" id="key3">У</button>
+                <button class="key" id="key4">К</button>
+                <button class="key" id="key5">Е</button>
+                <button class="key" id="key6">Н</button>
+                <button class="key" id="key7">Г</button>
+                <button class="key" id="key8">Ш</button>
+                <button class="key" id="key9">Щ</button>
+                <button class="key" id="key10">З</button>
+                <button class="key" id="key11">Х</button>
+                <button class="key" id="key12">Ъ</button>
+            </div>
+            <div class="child">
+                <button class="key" id="key13">Ф</button>
+                <button class="key" id="key14">Ы</button>
+                <button class="key" id="key15">В</button>
+                <button class="key" id="key16">А</button>
+                <button class="key" id="key17">П</button>
+                <button class="key" id="key18">Р</button>
+                <button class="key" id="key19">О</button>
+                <button class="key" id="key20">Л</button>
+                <button class="key" id="key21">Д</button>
+                <button class="key" id="key22">Ж</button>
+                <button class="key" id="key23">Э</button>
+            </div>
+            <div class="child">
+                <button class="key" id="key24">Я</button>
+                <button class="key" id="key25">Ч</button>
+                <button class="key" id="key26">С</button>
+                <button class="key" id="key27">М</button>
+                <button class="key" id="key28">И</button>
+                <button class="key" id="key29">Т</button>
+                <button class="key" id="key30">Ь</button>
+                <button class="key" id="key31">Б</button>
+                <button class="key" id="key32">Ю</button>
+            </div>
+            <div class="child"><button class="space"></button></div>
+        </div>
+        <div class="foof">
+            <button id="simba" onclick="reset()" data-aos="fade-up">reset</button>
+            <a href="index.html"><button id="simba" data-aos="fade-up">вернуться на главную страницу</button></a>
+
+        </div>
+        <div class="factor" id="factor">
+            <h1 class="int" id="int">Интересный факт</h1>
+            <p id="fact" class="fact"></p>
+        </div>
+    </div>
+    <script src="keydown.js"></script>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>

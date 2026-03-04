@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b0b1d">
+    <title>Крестики-нолики</title>
+    <link rel="stylesheet" href="toe.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="zero">
+    <section class="container main">
+        <h1 id="round"></h1>
+        
+        <div class="cubes" data-aos="zoom-in" data-aos-duration="800">
+            <div class="tria">
+                <div class="cube" id="cube1"></div>
+                <div class="cube" id="cube2"></div>
+                <div class="cube" id="cube3"></div>
+            </div>
+            <div class="tria">
+                <div class="cube" id="cube4"></div>
+                <div class="cube" id="cube5"></div>
+                <div class="cube" id="cube6"></div>
+            </div>
+            <div class="tria">
+                <div class="cube" id="cube7"></div>
+                <div class="cube" id="cube8"></div>
+                <div class="cube" id="cube9"></div>
+            </div>
+        </div>
+        
+        <p id="result"></p>
+        
+        <button id="start" onclick="op()" data-aos="fade-up" data-aos-delay="200">Перезапустить</button>
+        <button id="start" onclick="back()" data-aos="fade-up" data-aos-delay="300">Вернуться на главную</button>
+    </section>
+    
+    <script src="toe.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 600,
+            easing: 'ease-out-cubic',
+            once: false
+        });
+    </script>
+</body>
+</html>
